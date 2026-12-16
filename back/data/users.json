@@ -1,0 +1,6 @@
+[
+  { "id": "u1", "prenom": "Camille", "email": "client@rustine.fr", "password": "client123", "role": "client" },
+  { "id": "u2", "prenom": "Léo", "email": "client2@rustine.fr", "password": "client123", "role": "client" },
+  { "id": "u3", "prenom": "Sam", "email": "meca@rustine.fr", "password": "meca123", "role": "mecanicien" },
+  { "id": "u4", "prenom": "Alex", "email": "responsable@rustine.fr", "password": "admin123", "role": "responsable" }
+]
