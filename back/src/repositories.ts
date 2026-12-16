@@ -1,6 +1,6 @@
-// REPOSITORIES : la seule couche qui sait OÙ sont rangées les données.
-// Les services ne connaissent que l'interface `Repository` :
-// demain on pourrait remplacer les fichiers JSON par une vraie base sans toucher aux services.
+/**  REPOSITORIES : la seule couche qui sait OÙ sont rangées les données.
+Les services ne connaissent que l'interface `Repository` : demain on pourrait remplacer les fichiers JSON par une vraie base sans toucher aux services. */
+
 import { readFileSync, writeFileSync } from 'node:fs';
 import { z } from 'zod';
 

@@ -1,7 +1,6 @@
-// CONTROLLERS : le lien entre HTTP et les services. Pour chaque requête :
-//   1. valider ce qui arrive avec Zod,  2. appeler le service,  3. renvoyer la réponse JSON.
-// Les méthodes sont des "fonctions fléchées" (= () => {}) pour garder le bon `this`
-// quand Express les appelle.
+/**  CONTROLLERS : le lien entre HTTP et les services. Pour chaque requête :
+   1. valider ce qui arrive avec Zod,  2. appeler le service,  3. renvoyer la réponse JSON.
+  Les méthodes sont des "fonctions fléchées" (= () => {}) pour garder le bon `this` quand Express les appelle. */
 import type { NextFunction, Request, Response } from 'express';
 import { ZodError } from 'zod';
 import { ErreurMetier, type Role } from './entities';

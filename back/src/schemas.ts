@@ -1,7 +1,8 @@
-// SCHÉMAS ZOD : ils vérifient la FORME des données (bons types, champs présents).
-// On s'en sert à deux moments :
-//   1. à la lecture des fichiers JSON (dans repositories.ts)
-//   2. à chaque donnée qui entre dans l'API (dans controllers.ts)
+/** SCHÉMAS ZOD : ils vérifient la FORME des données (bons types, champs présents).
+On s'en sert à deux moments :
+  1. à la lecture des fichiers JSON (dans repositories.ts)
+  2. à chaque donnée qui entre dans l'API (dans controllers.ts) */ 
+  
 import { z } from 'zod';
 
 z.config(z.locales.fr()); // messages d'erreur de Zod en français

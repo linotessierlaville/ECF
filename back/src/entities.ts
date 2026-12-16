@@ -1,6 +1,5 @@
-// ENTITÉS : chaque classe représente un objet du métier.
-// Une entité refuse d'être créée si une règle n'est pas respectée :
-// il est donc impossible d'avoir une pièce avec une quantité négative, par exemple.
+/**  ENTITÉS : chaque classe représente un objet du métier.
+ Une entité refuse d'être créée si une règle n'est pas respectée : il est donc impossible d'avoir une pièce avec une quantité négative, par exemple. */
 
 export type Role = 'client' | 'mecanicien' | 'responsable';
 

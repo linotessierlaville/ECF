@@ -1,6 +1,5 @@
-// SERVICES : la logique métier (les règles de l'atelier).
-// Chaque service reçoit ses repositories par le constructeur (injection de dépendances) :
-// il ne sait pas que les données sont dans des fichiers JSON.
+/** SERVICES : la logique métier (les règles de l'atelier).
+ Chaque service reçoit ses repositories par le constructeur (injection de dépendances) : il ne sait pas que les données sont dans des fichiers JSON. */
 import { randomUUID } from 'node:crypto';
 import { ErreurMetier, estPasse, HEURES, NB_POSTES, Piece, RendezVous, User } from './entities';
 import type { Repository } from './repositories';
